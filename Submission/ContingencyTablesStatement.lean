@@ -2704,7 +2704,7 @@ open OAI.ContingencyTables OAI.CommonBasesFPRAS
 open CompletionCounts SmallGraphProfiles
 open scoped BigOperators Classical
 def idealL (d : ℕ) : ℕ := 3 * d
-def idealU (d : ℕ) : ℕ := 5 * d ^ 3
+def idealU (d : ℕ) : ℕ := 5 * d ^ 3 + 0
 universe u
 variable {I J : Type u} [Fintype I] [Fintype J] [LinearOrder I] [LinearOrder J]
 noncomputable abbrev cutoff : ℕ := idealU (dimensionAllowance (I := I) (J := J))
