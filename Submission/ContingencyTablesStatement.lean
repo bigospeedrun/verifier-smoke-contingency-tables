@@ -2739,6 +2739,6 @@ def Bound (A : ℚ) : Prop :=
   ∀ {I J : Type} [Fintype I] [Fintype J] [LinearOrder I] [LinearOrder J]
     (r : I → ℕ) (c : J → ℕ) (htotal : ∑ i, r i = ∑ j, c j) (H : IdealStates r c → ℝ),
     (feasibleChain r c htotal).variance H ≤
-      ((A : ℝ) * (dimensionAllowance (I := I) (J := J) : ℝ) ^ 17) * (feasibleChain r c htotal).energy H
+      ((A : ℝ) * (dimensionAllowance (I := I) (J := J) : ℝ) ^ 18) * (feasibleChain r c htotal).energy H
 
 end BigOSpeedrun.ContingencyTables
